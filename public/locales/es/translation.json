@@ -1,0 +1,84 @@
+{
+    "Menu": {
+        "Home": "Home",
+        "Our Services": "Nuestros Servicios",
+        "PPEC Staff": "Personal PPEC",
+        "Therapy Team": "Equipo de terapia",
+        "Nursing Team": "Equipo de enfermeros",
+        "Aba Team": "Equipo de ABA",
+        "Tutorials": "Tutoriales",
+        "Contact Us": "CONTÁCTENOS",
+        "Privacy Policy": "POLÍTICA DE PRIVACIDAD",
+        "Terms and conditions": "TÉRMINOS Y CONDICIONES",
+        "Fort Lauderdale": "Fort Lauderdale",
+        "Thanks": "Thanks",
+        "Location": "Miami"
+    },
+    "Button": {
+        "Book a free tour": "RESERVA UN TOUR GRATUITO",
+        "3D virtual tour": "visita virtual en 3D",
+        "View all": "VER TODO",
+        "Call us now": "LLÁMANOS AHORA",
+        "Therapy tutorials": "TUTORIALES DE TERAPIA",
+        "Nursing tutorials": "TUTORIALES DE ENFERMERÍA",
+        "Watch this tutorial": "Mira este tutorial",
+        "Visit us": "VISÍTANOS",
+        "Submit": "ENVIAR",
+        "Miami Location": "Miami Location",
+        "Fort Lauderdale Location": "Fort Lauderdale Location"
+    },
+    "Title": {
+        "Why": "POR QUÉ",
+        "us?": "NOSOTROS?",
+        "Why us?": "POR QUÉ NOSOTROS?",
+        "What": "Lo",
+        "What To": "What To",
+        "Expect": "Expect",
+        "We": "Que",
+        "Do": "Hacemos",
+        "You +": "Tu +",
+        "Glory To God": "Glory To God",
+        "Plan your": "PLANIFICA TU",
+        "Visit to": "VISITA A",
+        "Our Facility": "NUESTRA LOCACIÓN",
+        "Plan Your Visit": "PLANIFICA TU VISITA",
+        "Today": "Hoy",
+        "Our": "NUESTRO",
+        "Services": "SERVICIOS",
+        "Physical Therapy": "Terapia física",
+        "Occupational therapy": "Terapia ocupacional",
+        "FAQ's": "FAQ's",
+        "Quick links": "ENLACES RÁPIDOS",
+        "WELCOME!": "¡BIENVENIDO!",
+        "A First of its Kind": "Una Escuela Única en su Tipo en un PPEC"
+    },
+    "Form": {
+        "Name": "NOMBRE",
+        "Email Address": "DIRECCIÓN DE CORREO ELECTRÓNICO",
+        "Phone number": "NÚMERO DE TELÉFONO",
+        "How Old is your Child?": "¿CUÁNTOS AÑOS TIENE SU NIÑO?",
+        "Service you are interest in": "SERVICIO QUE TE INTERESA",
+        "Do you have medicaid?": "¿TIENES MEDICAID?",
+        "Your Message": "TU MENSAJE"
+    },
+    "Text": {
+        "We Would Love To Hear From You": "NOS ENCANTARÍA ESCUCHAR DE USTED",
+        "Glory To God PPEC Facility": "GLORY TO GOD PPEC",
+        "Physical Therapy Team": "Equipo de fisioterapia",
+        "Speech Therapy Team": "Equipo de terapia de lenguaje",
+        "Occupational Therapy Team": "Equipo de Terapia Ocupacional",
+        "Aba Team": "Equipo de ABA",
+        "Glory to God School Description": "La Escuela Glory to God se destaca como un programa pionero, combinando la compasión de un PPEC con la estructura de un salón de clases. Este enfoque asegura que los niños no solo reciban la atención médica que necesitan, sino también la oportunidad de aprender, socializar y tener éxito.",
+        "Glory to God School Support": "Ya sea que su hijo esté dando sus primeros pasos, aprendiendo a comunicarse, o preparándose para la independencia futura, la Escuela Glory to God está aquí para caminar junto a su familia."
+    },
+    "Metas": {
+        "Description": {
+            "Home": "Un PPEC es un centro de cuidados pediátricos prolongados recetados que ofrece cuidado infantil para niños con discapacidades y necesidades médicas especiales.",
+            "Contact Us": "Por favor contáctenos para preguntas y para programar una visita.",
+            "PPEC Staff": "Personal Glory To God PPEC.",
+            "Our Services": "Descubre nuestros servicios.",
+            "Therapy Team": "Equipo de terapia de Glory To God PPEC.",
+            "Tutorials": "Descubre más con nuestros tutoriales de terapia."
+        }
+    }
+}

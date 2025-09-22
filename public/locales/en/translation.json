@@ -1,0 +1,86 @@
+{
+    "Menu": {
+        "Home": "Home",
+        "Our Services": "Our Services",
+        "PPEC Staff": "PPEC Staff",
+        "Therapy Team": "Therapy Team",
+        "Nursing Team": "Nursing Team",
+        "Aba Team": "ABA Team",
+        "Tutorials": "Tutorials",
+        "Contact Us": "Contact Us",
+        "Privacy Policy": "Privacy Policy",
+        "Terms and conditions": "Terms and conditions",
+        "Fort Lauderdale": "Fort Lauderdale",
+        "Thanks": "Thanks",
+        "Location": "Miami"
+    },
+    "Button": {
+        "Book a free tour": "Book a free tour",
+        "3D virtual tour": "3D virtual tour",
+        "View all": "View all",
+        "Call us now": "Call us now",
+        "Therapy tutorials": "Therapy Tutorials",
+        "Nursing tutorials": "Nursing Tutorials",
+        "Watch this tutorial": "Watch this tutorial",
+        "Visit us": "Visit us",
+        "Submit": "Submit",
+        "Miami Location": "Miami Location",
+        "Fort Lauderdale Location": "Fort Lauderdale Location"
+        
+    },
+    "Title": {
+        "Why": "Why",
+        "us?": "us?",
+        "Why us?": "Why us?",
+        "What": "What",
+        "What To": "What To",
+        "Expect": "Expect",
+        "We": "We",
+        "Do": "Do",
+        "You +": "You +",
+        "Glory To God": "Glory To God",
+        "Plan your": "Plan your",
+        "Visit to": "Visit to",
+        "Our Facility": "Our Facility",
+        "Plan Your Visit": "Plan Your Visit",
+        "Today": "Today",
+        "Our": "Our",
+        "Services": "Services",
+        "Physical Therapy": "Physical Therapy",
+        "Occupational therapy": "Occupational therapy",
+        "FAQ's": "FAQ's",
+        "Quick links": "Quick links",
+        "WELCOME!": "WELCOME!",
+        "Fort Lauderdale": "Fort Lauderdale",
+        "A First of its Kind": "A First-of-its-Kind School at a PPEC"
+    },
+    "Form": {
+        "Name": "Name",
+        "Email Address": "Email Address",
+        "Phone number": "Phone number",
+        "How Old is your Child?": "How Old is your Child?",
+        "Service you are interest in": "Service you are interest in",
+        "Do you have medicaid?": "Do you have medicaid?",
+        "Your Message": "Your Message"
+    },
+    "Text": {
+        "We Would Love To Hear From You": "WE WOULD LOVE TO HEAR FROM YOU",
+        "Glory To God PPEC Facility": "Glory To God PPEC Facility",
+        "Physical Therapy Team": "Physical Therapy Team",
+        "Speech Therapy Team": "Speech Therapy Team",
+        "Occupational Therapy Team": "Occupational Therapy Team",
+        "Aba Team": "ABA Team",
+        "Glory to God School Description": "Glory to God School stands as a pioneering program, combining the compassion of a PPEC with the structure of a classroom. This approach ensures that children not only receive the medical care they need, but also the opportunity to learn, socialize, and succeed.",
+        "Glory to God School Support": "Whether your child is taking their first steps, learning to communicate, or preparing for future independence, Glory to God School is here to walk alongside your family."
+    },
+    "Metas": {
+        "Description": {
+            "Home": "Glory to God PPEC is the largest Prescribed Pediatric Extended Care Facility located in miami that offers nursing and therapy services to families with medically fragile infants and children. Our facility is dedicated to providing top-notch care and support to children in need, while also honoring God in everything we do.",
+            "Contact Us": "Please contact us for questions and to schedule a visit.",
+            "PPEC Staff": "Your Glory To God PPEC Staff.",
+            "Our Services": "Discover our services.",
+            "Therapy Team": "Your Glory To God PPEC Therapy Team.",
+            "Tutorials": "Discover more with our therapy tutorials."
+        }
+    }
+}

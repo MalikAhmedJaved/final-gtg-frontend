@@ -1,0 +1,233 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    font-family: "Montserrat", sans-serif;
+}
+
+.container {
+    max-width: 1920px !important;
+}
+
+.slick-next {
+    right: 0px !important;
+}
+.slick-prev {
+    left: 0px !important;
+}
+.slick-prev::before,
+.slick-next::before {
+    color: black !important;
+}
+
+.slick-dots {
+    bottom: -50px !important;
+}
+
+.slick-dots li button:before {
+    font-size: 12px !important;
+}
+
+.css-yw020d-MuiAccordionSummary-expandIconWrapper,
+.css-1fx8m19 {
+    width: fit-content;
+}
+
+#aba-team .slick-track {
+    margin-right: 0%;
+    margin-left: 0%;
+}
+
+.css-heg063-MuiTabs-flexContainer,
+.css-k008qs {
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+}
+.css-heg063-MuiTabs-flexContainer button,
+.css-k008qs button {
+    width: fit-content !important;
+}
+.css-1h9z7r5-MuiButtonBase-root-MuiTab-root.Mui-selected,
+.css-1q2h7u5.Mui-selected {
+    color: white !important;
+    background-color: black;
+}
+.css-1aquho2-MuiTabs-indicator,
+.css-ttwr4n {
+    display: none !important;
+}
+
+@layer utilities {
+    .fadeIn {
+        opacity: 0;
+        animation: fadeInAnimation ease 500ms forwards;
+    }
+
+    .absolute-center {
+        @apply absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2;
+    }
+}
+
+@layer components {
+    .fit-element {
+        @apply w-fit w-auto;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+        @apply bg-transparent py-5 px-7 md:px-12;
+    }
+
+    input,
+    select {
+        @apply border-none focus:border-none focus:!ring-0 focus:!outline-none placeholder:uppercase placeholder:text-black placeholder:text-sm md:placeholder:text-base;
+    }
+    select {
+        @apply uppercase text-sm;
+    }
+    textarea {
+        @apply border-none focus:border-none focus:!ring-0 focus:!outline-none placeholder:text-sm placeholder:uppercase placeholder:text-black pt-7;
+    }
+    .error-msg {
+        @apply text-red-600 text-xs md:text-sm px-7 md:px-12 py-3 capitalize;
+    }
+
+    .social-icon {
+        @apply fit-element text-2xl text-black/30 hover:text-black;
+    }
+    a {
+        @apply hover:underline;
+    }
+
+    .button-rounded {
+        @apply px-10 xl:px-16 py-2 border border-black rounded-full hover:bg-black hover:text-white hover:no-underline uppercase fit-element text-sm whitespace-nowrap;
+    }
+    .white-button-rounded {
+        @apply px-10 py-3 bg-white shadow-lg rounded-full hover:bg-black hover:text-white hover:no-underline uppercase fit-element text-sm whitespace-nowrap;
+    }
+
+    .desktop-menu {
+        @apply fixed z-30 top-16 fit-element flex items-center justify-center overflow-hidden rounded-full border border-black;
+    }
+    .desktop-menu a {
+        @apply px-3 text-sm lg:text-base lg:px-5 py-3 whitespace-nowrap uppercase bg-white/90 hover:bg-black hover:text-white duration-300 transition hover:no-underline;
+    }
+    .desktop-menu a.nav-active {
+        @apply bg-black text-white;
+    }
+    .home-desktop-menu {
+        @apply absolute top-[27%] left-[10%] hidden md:flex text-white font-bold flex-col gap-5 uppercase pt-7 px-10 pb-14 z-10 fit-element h-fit max-h-fit max-w-fit border-l-2 border-white bg-transparent;
+    }
+    .home-desktop-menu a {
+        @apply hover:translate-x-1 hover:no-underline;
+    }
+
+    .mobileMenuContainer {
+        @apply fixed z-20 flex md:hidden justify-between py-1 px-2 items-center;
+    }
+
+    .mobileMenu {
+        @apply fixed fit-element z-20 md:hidden;
+    }
+    .mobileMenu .background {
+        @apply flex flex-col items-center justify-center;
+    }
+    .mobileNavigation li {
+        @apply flex items-center justify-center;
+    }
+    .mobileNavigation li a {
+        @apply fit-element py-3;
+    }
+    .mobileMenuContent {
+        @apply fit-element p-10;
+    }
+    .mobileNavigation {
+        @apply mx-auto uppercase;
+    }
+    .mobileNavigation .logo {
+        @apply mb-5 flex items-center justify-center;
+    }
+    .mobileNavigation .langs {
+        @apply flex mt-7 items-center justify-center gap-7;
+    }
+
+    .home-services {
+        @apply min-h-[200px] fit-element xl:flex flex-col md:flex-row items-center justify-center divide-x divide-black hidden;
+    }
+
+    .mobile-home-services {
+        @apply relative xl:hidden mb-20;
+    }
+
+    .service-container {
+        @apply !flex items-center justify-center p-3;
+    }
+
+    .tutorials-tabs {
+        @apply flex items-center justify-center gap-14 fit-element border border-black rounded-[40px] overflow-hidden;
+    }
+    .tutorials-tab {
+        @apply !px-5 md:!px-14 !py-5 !text-xs sm:!text-sm md:!text-base !text-black !rounded-[40px];
+    }
+
+    .youtube-link-button {
+        @apply flex items-center fit-element text-white hover:text-black bg-black hover:bg-white border-black border rounded-[40px] gap-5 px-10 py-4 hover:no-underline;
+    }
+
+    #head-of-therapy ul {
+        @apply list-disc pl-5 sm:pl-10;
+    }
+    #aba ul {
+        @apply list-disc pl-5 sm:pl-10 space-y-7;
+    }
+    #conditions ol {
+        @apply flex flex-col gap-5 list-decimal pl-5 md:pl-10;
+    }
+
+    .section-container {
+        @apply md:max-w-[90%] xl:max-w-[80%] mx-auto;
+    }
+}
+
+@keyframes fadeInAnimation {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Début personnalisation scrollbar */
+/* width */
+::-webkit-scrollbar {
+    width: 7px;
+    height: 5px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    border-radius: 100vh;
+    background: #edf2f700;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background: #526274;
+    border-radius: 100vh;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: #a0aec0;
+}
+/* Fin personnalisation scrollbar */

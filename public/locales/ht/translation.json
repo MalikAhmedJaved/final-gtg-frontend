@@ -1,0 +1,84 @@
+{
+    "Menu": {
+        "Home": "HOME",
+        "Our Services": "Sevis nou yo",
+        "PPEC Staff": "Pèsonèl PPEC",
+        "Therapy Team": "EKIP TERAPI",
+        "Nursing Team": "EKIP SWEN ENFIMYE",
+        "Aba Team": "EKIP ABA",
+        "Tutorials": "TITORYÈL",
+        "Contact Us": "Kontakte Nou",
+        "Privacy Policy": "Politik Konfidansyalite",
+        "Terms and conditions": "Tèm ak Kondisyon",
+        "Fort Lauderdale": "Fort Lauderdale",
+        "Thanks": "Thanks",
+        "Location": "Miami"
+    },
+    "Button": {
+        "Book a free tour": "REZÈVE YON VIZIT GRATIS",
+        "3D virtual tour": "3D vwayaj vityèl",
+        "View all": "WÈ TOUT",
+        "Call us now": "RELE NOU KOUNYE A",
+        "Therapy tutorials": "TITORYÈL TERAPI ",
+        "Nursing tutorials": "TITORYÈL SWEN ENFIMYE",
+        "Watch this tutorial": "Gade TITORYÈL sa a",
+        "Visit us": "VIZITE NOU",
+        "Submit": "SOUMET",
+        "Miami Location": "Miami Location",
+        "Fort Lauderdale Location": "Fort Lauderdale Location"
+    },
+    "Title": {
+        "Why": "POUKISA",
+        "us?": "se nou?",
+        "Why us?": "POUKISA se nou?",
+        "What": "KISA",
+        "What To": "What To",
+        "Expect": "Expect",
+        "We": "NOU",
+        "Do": "FÈ",
+        "You +": "Ou +",
+        "Glory To God": "Glory To God",
+        "Plan your": "PLANIFIYE",
+        "Visit to": "VIZITE OU NAN",
+        "Our Facility": "ETABLISMAN NOU AN",
+        "Plan Your Visit": "PLANIFIYE OU VIZITE",
+        "Today": "Jodi a",
+        "Our": "Nou",
+        "Services": "Sèvis",
+        "Physical Therapy": "Terapi fizik",
+        "Occupational therapy": "Swen Enfimyè",
+        "FAQ's": "FAQ's",
+        "Quick links": "Lyen RAPID",
+        "WELCOME!": "BIENVENI!",
+        "A First of its Kind": "Yon Lekòl Premye Kalite nan yon PPEC"
+    },
+    "Form": {
+        "Name": "NON",
+        "Email Address": "ADRÈS IMÈL",
+        "Phone number": "NIMEWO TELEFÒN",
+        "How Old is your Child?": "KI LAJ PITIT OU A GENYEN?",
+        "Service you are interest in": "SÈVIS OU ENTERESE LADA AN ",
+        "Do you have medicaid?": "OU GENYEN MEDICAID?",
+        "Your Message": "MESAJ OU A"
+    },
+    "Text": {
+        "We Would Love To Hear From You": "NOU TA RENMEN TANDE OU",
+        "Glory To God PPEC Facility": "ETABLISMAN GLORY TO GOD PPEC  ",
+        "Physical Therapy Team": "Ekip Terapi Fizik",
+        "Speech Therapy Team": "Ekip terapi lapawòl",
+        "Occupational Therapy Team": "Ekip Terapi Okipasyonèl",
+        "Aba Team": "EKIP ABA",
+        "Glory to God School Description": "Lekòl Glory to God kanpe kòm yon pwogram pyonye, ki konbine konpasyon yon PPEC ak estrikti yon sal klas. Apwòch sa a asire ke timoun yo pa sèlman resevwa swen medikal yo bezwen, men tou opòtinite pou yo aprann, sosyalize, ak reyisi.",
+        "Glory to God School Support": "Kit pitit ou a ap pran premye etap yo, aprann kominike, oswa prepare pou endepandans nan lavni, Lekòl Glory to God la pou mache ansanm ak fanmi ou."
+    },
+    "Metas": {
+        "Description": {
+            "Home": "Yon PPEC se yon Etablisman Swen Pwolonje Pedyat ki Preskri ki ofri gadri pou timoun ki gen andikap ak bezwen medikal espesyal.",
+            "Contact Us": "Tanpri kontakte nou pou kesyon ak pou planifye yon vizit.",
+            "PPEC Staff": "Anplwaye Glory To God PPEC ou a.",
+            "Our Services": "Dekouvri sèvis nou yo.",
+            "Therapy Team": "Ekip Terapi Glory To God PPEC.",
+            "Tutorials": "Dekouvri plis ak tutoryèl terapi nou yo."
+        }
+    }
+}
